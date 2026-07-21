@@ -1,6 +1,10 @@
 import { useRef, useEffect, useState } from 'react'
 import TechTile from '../components/TechTile'
-import { TECH_MARQUEE_ROW1, TECH_MARQUEE_ROW2 } from '../data/portfolio'
+import {
+  TECH_MARQUEE_ROW1,
+  TECH_MARQUEE_ROW2,
+  TECH_TILE_ASSETS,
+} from '../data/portfolio'
 
 function triple<T>(arr: T[]) {
   return [...arr, ...arr, ...arr]
@@ -27,9 +31,17 @@ function MarqueeRow({
         willChange: 'transform',
       }}
     >
-      {tripled.map((label, i) => (
-        <TechTile key={`${label}-${i}`} label={label} />
-      ))}
+      {tripled.map((label, i) => {
+        const asset = TECH_TILE_ASSETS[label] ?? { image: '/tech/network-routing.jpg' }
+        return (
+          <TechTile
+            key={`${label}-${i}`}
+            label={label}
+            image={asset.image}
+            logo={asset.logo}
+          />
+        )
+      })}
     </div>
   )
 }

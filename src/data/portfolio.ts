@@ -20,6 +20,35 @@ export const NAV_LINKS = [
   { label: 'Contact', href: '#contact' },
 ]
 
+export type TechTileAsset = {
+  image: string
+  logo?: string
+}
+
+export const TECH_TILE_ASSETS: Record<string, TechTileAsset> = {
+  BGP: { image: '/tech/network-routing.jpg' },
+  OSPF: { image: '/tech/network-globe.jpg' },
+  VLANs: { image: '/tech/network-routing.jpg' },
+  'Palo Alto': { image: '/tech/network-security.jpg', logo: '/tech/palo-alto.svg' },
+  Fortinet: { image: '/tech/network-security.jpg', logo: '/tech/fortinet.svg' },
+  'Cisco ASA': { image: '/tech/network-security.jpg', logo: '/tech/cisco.svg' },
+  Splunk: { image: '/tech/monitoring.jpg', logo: '/tech/splunk.svg' },
+  'Azure AD': { image: '/tech/network-globe.jpg', logo: '/tech/azure.svg' },
+  PowerShell: { image: '/tech/network-routing.jpg', logo: '/tech/powershell.svg' },
+  Ansible: { image: '/tech/network-routing.jpg', logo: '/tech/ansible.svg' },
+  Wireshark: { image: '/tech/network-security.jpg', logo: '/tech/wireshark.svg' },
+  CCNA: { image: '/tech/network-routing.jpg', logo: '/tech/cisco.svg' },
+  'Zero Trust': { image: '/tech/zero-trust.jpg' },
+  'IPsec VPN': { image: '/tech/vpn-security.jpg' },
+  'Active Directory': { image: '/tech/monitoring.jpg', logo: '/tech/microsoft.svg' },
+  'VMware ESXi': { image: '/tech/monitoring.jpg', logo: '/tech/vmware.svg' },
+  Python: { image: '/tech/network-routing.jpg', logo: '/tech/python.svg' },
+  ServiceNow: { image: '/tech/monitoring.jpg' },
+  Linux: { image: '/tech/network-routing.jpg', logo: '/tech/linux.svg' },
+  Nagios: { image: '/tech/monitoring.jpg' },
+  SolarWinds: { image: '/tech/monitoring.jpg' },
+}
+
 export const TECH_MARQUEE_ROW1 = [
   'BGP',
   'OSPF',
