@@ -1,0 +1,71 @@
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4
+ * macrostructure: Marquee Hero · genre: atmospheric · tone: technical
+ * theme: custom (vibe: "dark network security studio" · paper oklch(7% 0.008 250) · accent oklch(62% 0.14 280) cool · Kanit + Kanit)
+ * nav: N9 edge-aligned · footer: Ft5 Statement
+ * contrast: pass (40–41) · nav: N9 · slop: pass (42–45) · honest: pass (46) · chrome: pass (47) · tokens: pass (48)
+ * responsive: pass (49) · mobile: pass (34, 49, 50–57)
+ * audience: hiring managers & IT leaders · use: showcase network/security work
+ */
+
+:root {
+  --color-paper: oklch(7% 0.008 250);
+  --color-paper-2: oklch(98% 0.008 250);
+  --color-ink: oklch(12% 0.012 250);
+  --color-ink-on-dark: oklch(88% 0.015 230);
+  --color-display: oklch(78% 0.02 230);
+  --color-muted: oklch(88% 0.015 230);
+  --color-muted-subtle: oklch(88% 0.015 230 / 0.7);
+  --color-accent: oklch(62% 0.14 280);
+  --color-accent-hover: oklch(58% 0.14 280);
+  --color-accent-active: oklch(54% 0.14 280);
+  --color-accent-ink: oklch(98% 0.01 250);
+  --color-accent-shadow: oklch(62% 0.14 280 / 0.25);
+  --color-border: oklch(88% 0.015 230);
+  --color-border-subtle: oklch(12% 0.012 250 / 0.15);
+  --color-border-on-dark: oklch(88% 0.015 230 / 0.25);
+  --color-muted-hover: oklch(88% 0.015 230 / 0.1);
+  --color-muted-active: oklch(88% 0.015 230 / 0.14);
+  --color-focus: oklch(75% 0.12 230);
+  --color-focus-ring: oklch(75% 0.12 230 / 0.35);
+
+  --font-display: 'Kanit', sans-serif;
+  --font-body: 'Kanit', sans-serif;
+
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 3.5rem;
+  --space-3xl: 5rem;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-display-s: clamp(2.5rem, 9vw, 7rem);
+  --text-display: clamp(3rem, 11vw, 9rem);
+  --text-section: clamp(3rem, 12vw, 10rem);
+  --text-stat: clamp(3rem, 10vw, 8.75rem);
+  --text-item-title: clamp(1rem, 2.2vw, 2.1rem);
+  --text-item-body: clamp(0.85rem, 1.6vw, 1.25rem);
+  --text-lede: clamp(0.75rem, 1.4vw, 1.5rem);
+  --text-about: clamp(1rem, 2vw, 1.35rem);
+
+  --ease-out: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --dur-fast: 200ms;
+  --dur-normal: 300ms;
+  --dur-slow: 600ms;
+  --dur-reveal: 700ms;
+
+  --radius-sm: 1rem;
+  --radius-md: 2.5rem;
+  --radius-lg: 3.75rem;
+  --radius-full: 9999px;
+
+  --lh-display: 1.04;
+}
